@@ -1,0 +1,5 @@
+openai_base_url="xxxx"
+openai_api_key = "xxx"
+mem0_key="xxxx"
+mem0_org_id="xxxx"
+mem0_project_id="xxxx"

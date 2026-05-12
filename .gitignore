@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+*.env
+.env.*
+.venv/
+venv/
+.streamlit/secrets.toml
+streamlit/secrets.toml
+secrets.toml
+*.mp3
+*.wav
+saved_audio/
